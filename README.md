@@ -55,6 +55,18 @@ Run the script as described in the installation section.
 The script will generate random usernames and check their availability on GitHub.
 Available usernames will be saved to a text file named available_usernames.txt.
 
+
+### Check a specific username
+
+You can check a single, specific username instead of running the random scanner:
+
+```bash
+python checker.py --username 96ibman
+```
+
+- If the username is taken, the script prints the GitHub profile link.  
+- If the username is available, it prints "USERNAME AVAILABLE" and writes it to `available2usernames.txt`.  
+
 ### Contributing
 
 We welcome contributions to improve this project. To contribute, please follow these steps:
